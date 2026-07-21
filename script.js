@@ -12,7 +12,7 @@
   var CONFIG = {
     // TODO: substitua pelo número real, formato internacional sem símbolos.
     // Exemplo: 55 (Brasil) + DDD + número => "5511999998888"
-    WHATSAPP_NUMBER: "5500000000000"
+    WHATSAPP_NUMBER: "5531999107539"
   };
 
   /* ---------------------------------------------------------
